@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Renda</title>
+  <meta name="description" content="هدية صغيرة من القلب لأغلى أخت، Renda 🌹">
+  <meta name="theme-color" content="#14070b">
+
+  <!-- ===== Open Graph (معاينة الرابط) =====
+       غيّر YOUR-SITE.netlify.app برابط موقعك الحقيقي بعد الرفع -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Renda">
+  <meta property="og:description" content="هدية صغيرة من القلب لأغلى أخت 🌹👑">
+  <meta property="og:url" content="https://YOUR-SITE.netlify.app/">
+  <meta property="og:image" content="https://YOUR-SITE.netlify.app/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ar_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Renda">
+  <meta name="twitter:description" content="هدية صغيرة من القلب لأغلى أخت 🌹👑">
+  <meta name="twitter:image" content="https://YOUR-SITE.netlify.app/assets/og-image.jpg">
+
+  <!-- ===== Favicon ===== -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- كل التنسيق داخل index.html فقط -->
+  <style>
+    :root{--wine-1:#4a0a1a;--wine-2:#7a1230;--gold:#d4af37;--gold-2:#f0d28a;--ivory:#f6efe6;--rose:#b3122f;--ink:#14070b;--gold-grad:linear-gradient(180deg,#f9e7b0 0%,#e2bd5a 45%,#b98a22 100%)}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Georgia,'Times New Roman',serif;background:var(--ink);color:var(--ivory);line-height:1.9;font-size:19px;-webkit-font-smoothing:antialiased;overflow-x:hidden}body.is-intro{overflow:hidden;height:100vh;height:100dvh}img{max-width:100%;display:block}.script{font-family:'Brush Script MT','Segoe Script',cursive;direction:ltr}.gold{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-weight:700;filter:drop-shadow(0 2px 8px rgba(212,175,55,.25))}.center{text-align:center}
+    #intro{position:fixed;inset:0;z-index:50;background:#000;overflow:hidden;transition:opacity 1.4s ease,visibility 1.4s}#intro.done{opacity:0;visibility:hidden;pointer-events:none}.intro-stage{position:absolute;inset:0;overflow:hidden}#introImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 55%;transform-origin:67% 50%;transform:scale(1);will-change:transform,filter}.intro-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.65) 100%)}.door-glow{position:absolute;left:67%;top:50%;width:10vmax;height:10vmax;transform:translate(-50%,-50%) scale(.2);opacity:0;pointer-events:none;background:radial-gradient(circle,#fff6d8 0%,#ffd983 35%,rgba(255,190,90,.35) 60%,transparent 72%);mix-blend-mode:screen}#introPetals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.intro-text{position:absolute;left:0;right:0;bottom:12%;text-align:center;pointer-events:none;opacity:0;transform:translateY(14px);transition:opacity 1.6s ease,transform 1.6s ease}.intro-text .script{font-size:clamp(54px,14vw,110px);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,0,0,.8))}.intro-text.show{opacity:1;transform:none;pointer-events:auto}.intro-music-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;padding:9px 20px;border-radius:30px;background:rgba(20,7,11,.72);color:var(--gold-2);border:1px solid rgba(212,175,55,.8);font:inherit;font-size:16px;cursor:pointer;backdrop-filter:blur(7px);box-shadow:0 5px 22px rgba(0,0,0,.45),0 0 15px rgba(212,175,55,.2);pointer-events:auto}.intro-music-btn:hover{background:rgba(122,18,48,.85)}.intro-music-btn .ico{font-size:21px;line-height:1}#skipBtn{position:absolute;top:max(16px,env(safe-area-inset-top));left:16px;z-index:5;background:rgba(20,7,11,.55);color:var(--gold-2);border:1px solid rgba(212,175,55,.6);padding:8px 18px;border-radius:30px;font:inherit;font-size:16px;cursor:pointer;backdrop-filter:blur(6px)}#skipBtn:hover{background:rgba(212,175,55,.2)}
+    #intro.walk #introImg{animation:dolly 7.5s cubic-bezier(.45,.05,.35,1) forwards}@keyframes dolly{0%{transform:scale(1) translate3d(0,0,0)}70%{transform:scale(1.9) translate3d(-1.5%,0,0)}100%{transform:scale(3.4) translate3d(-2%,0,0);filter:brightness(1.35)}}#intro.walk .door-glow{animation:glow 7.5s ease-in forwards}@keyframes glow{0%,55%{opacity:0;transform:translate(-50%,-50%) scale(.2)}80%{opacity:.85;transform:translate(-50%,-50%) scale(2)}100%{opacity:1;transform:translate(-50%,-50%) scale(14)}}
+    #site{position:relative;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(122,18,48,.55),transparent 60%),linear-gradient(180deg,#14070b,#2a0712 40%,#14070b);opacity:0;transition:opacity 1.6s ease}body:not(.is-intro) #site{opacity:1}#site::before{content:"";position:fixed;inset:0;z-index:0;background:url('assets/background.jpg') center top/cover no-repeat;opacity:.9}@media (min-width:900px){#site::before{background:url('assets/background.jpg') center top/auto 100% no-repeat,radial-gradient(ellipse at center,#3a0a1b,#14070b 75%)}}#site::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(20,7,11,.25),rgba(20,7,11,.55))}#petals{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}.stage{position:relative;z-index:2;width:min(640px,calc(100% - 40px));margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 0 120px}@media (min-width:900px){.stage{width:min(470px,calc(100% - 40px))}}.hero{margin:6px 0 26px}.banner{width:100%;border-radius:14px;border:1px solid rgba(212,175,55,.55);box-shadow:0 10px 40px rgba(0,0,0,.6),0 0 30px rgba(212,175,55,.15)}.card{position:relative;margin:26px 0;padding:28px 24px;background:linear-gradient(160deg,rgba(74,10,26,.78),rgba(20,7,11,.82));border:1px solid rgba(212,175,55,.5);border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.5),inset 0 0 40px rgba(122,18,48,.25);backdrop-filter:blur(3px)}.card::before,.card::after{content:"❖";position:absolute;color:var(--gold);font-size:14px;opacity:.8;top:8px}.card::before{right:12px}.card::after{left:12px}.card h2,#gallery h2{font-size:30px;margin-bottom:10px;line-height:1.5}.card p{color:var(--ivory);text-align:justify;text-justify:inter-word}.hearts{list-style:none}.hearts li{padding:6px 0 6px 0;padding-right:30px;position:relative}.hearts li::before{content:"♥";position:absolute;right:0;color:var(--rose);text-shadow:0 0 8px rgba(179,18,47,.7)}#gallery{margin:40px 0}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.gallery figure{border:1px solid rgba(212,175,55,.6);border-radius:14px;overflow:hidden;background:#1b0a10;box-shadow:0 8px 24px rgba(0,0,0,.55)}.gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%}.gallery figcaption{padding:8px 10px;font-size:15px;color:var(--gold-2);text-align:center}.foot{text-align:center;margin-top:50px}.foot .big{font-size:clamp(60px,16vw,96px);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}.foot p{color:var(--gold-2)}.reveal{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}.reveal.in{opacity:1;transform:none}#musicBtn{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:18px;z-index:20;width:52px;height:52px;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 30% 30%,#7a1230,#3a0714);border:1.5px solid var(--gold);color:var(--gold-2);font-size:24px;box-shadow:0 6px 20px rgba(0,0,0,.6),0 0 18px rgba(212,175,55,.3)}#musicBtn.playing .ico{animation:spin 4s linear infinite}#musicBtn.muted{opacity:.7}#musicBtn.muted::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;background:var(--gold-2);transform:rotate(-40deg)}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){#intro.walk #introImg,#intro.walk .door-glow{animation:none}.reveal{transition:none;opacity:1;transform:none}}
+  </style>
+</head>
+<body class="is-intro">
+
+  <!-- ================= 1) الدخلة ================= -->
+  <section id="intro" aria-label="مقدمة">
+    <div class="intro-stage">
+      <img id="introImg" src="assets/intro.jpg" alt="أميرة تمشي في قاعة القصر نحو الباب الكبير">
+      <div class="intro-vignette"></div>
+      <div class="door-glow" id="doorGlow"></div>
+    </div>
+    <canvas id="introPetals"></canvas>
+    <div class="intro-text" id="introText">
+      <span class="script">Renda</span>
+      <button id="introMusicBtn" class="intro-music-btn" type="button" aria-label="تشغيل أو إيقاف الأغنية">
+        <span class="ico">♪</span>
+        <span>ادخل</span>
+      </button>
+    </div>
+    <button id="skipBtn" type="button">تخطي ›</button>
+  </section>
+
+  <!-- ================= 2) المحتوى ================= -->
+  <main id="site" aria-hidden="true">
+    <canvas id="petals"></canvas>
+
+    <div class="stage">
+      <!-- الهيرو -->
+      <header class="hero">
+        <img src="assets/banner.jpg" alt="Renda" class="banner">
+      </header>
+
+      <!-- رسالة -->
+      <section class="card reveal" id="message">
+        <h2 class="gold">إلى أغلى أخت</h2>
+        <p>
+          <!-- ✎ عدّل الكلام ده براحتك -->
+        وجودك في حياتي حاجة جميلة بجد، وأنتِ من الناس اللي ليهم مكانة خاصة عندي، مش لمجرد إنك شخص عزيز، لكن لأنك بالنسبة لي زي أخت غالية على قلبي 🤍🫂
+
+يمكن مش دايمًا بعرف أعبّر عن اللي جوايا بالطريقة الصح، وممكن أوقات أقول أو أعمل حاجة تضايقك من غير ما أقصد، وعشان كده حابب أقولك من قلبي: أنا آسف ليكي على كل مرة زعلتك فيها، سواء كنت عارف إني زعلتك أو حتى ماخدتش بالي. والله ما كان قصدي في يوم أكون سبب في زعلك أو أخليكي تحسي إنك مش مهمة عندي. 🌷🤍
+
+ولو في موقف حصل مني وفهمتيه بطريقة ضايقتك، فأنا بعتذر عنه، لأن آخر حاجة أتمنى تحصل بينا إن حاجة بسيطة تعمل مسافة أو تخلي الود اللي بينا يقل.
+
+إنتِ ليكي عندي كل الاحترام والتقدير، ووجودك كأخت وصديقة غالية حاجة أنا بقدرها جدًا. ومهما حصل، أتمنى دايمًا تفضلي عارفة إن نيتي تجاهك خير، وإن مكانتك عندي محفوظة، وإن زعلك عمره ما كان شيء عادي بالنسبة لي. 🤍
+
+بتمنالك من قلبي كل الخير والراحة والنجاح، وأتمنى أشوفك دايمًا مبسوطة وضحكتك موجودة، وربنا يبعد عنك أي حاجة ممكن تضايقك أو تكسر خاطرك، ويعوضك بكل حاجة جميلة تستاهليها. 🌸
+
+وأتمنى إن أي سوء فهم أو زعل حصل قبل كده يفضل مجرد موقف وعدّى، ونفضل محافظين على المحبة والاحترام والود اللي بينا. مش لازم كل حاجة تكون مثالية، المهم إننا نعرف نعتذر لبعض ونعدّي أي حاجة ونفضل كويسين. 🫂🤍
+
+وفي النهاية، لو كنت زعلتك في يوم، بقصد أو من غير قصد، فأنا آسف بجد، ومش بقولها مجرد كلام، أنا بقولها لأنك غالية عندي ومش حابب أشوف بينا زعل أو جفاء هااا خلي بالك من جفاء دي .
+
+ربنا يحفظك ويسعد قلبك ويكتبلك أيام جميلة، ويفضل بينا الود والمحبة دايمًا يا أختي الغالية 🤍🌷🫂
+
+        </p>
+      </section>
+
+      <!-- صور -->
+      <section class="reveal" id="gallery" aria-label="صور">
+        <h2 class="gold center">لحظات جميلة ليك يا قمري</h2>
+        <div class="gallery">
+          <figure><img loading="lazy" src="assets/photos/photo5.jpg" alt=""><figcaption>(الصورة حلوة، بس اللي مخليها أحلى صاحبتها 🌷🤍)</figcaption></figure>
+          <figure><img loading="lazy" src="assets/photos/photo2.jpg" alt=""><figcaption>(ذوقك وحضورك دايمًا مميزين ✨🤍)</figcaption></figure>
+          <figure><img loading="lazy" src="assets/photos/photo4.jpg" alt=""><figcaption>(هو الجمال ده طبيعي ولا الكاميرا متحيزة؟😉♥️)</figcaption></figure>
+          <figure><img loading="lazy" src="assets/photos/photo1.jpg" alt=""><figcaption>(احلي واحده عندي واحلا ريندى في العالم♥️)</figcaption></figure>
+          <figure><img loading="lazy" src="assets/photos/photo3.jpg" alt=""><figcaption>(مفيش كلام يوصف الي عايز اقوله )</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- قسم مؤقت 1 -->
+      <section class="card reveal">
+        <h2 class="gold">اللي بحبه فيكي</h2>
+        <ul class="hearts">
+          <li>(طيبتك)</li>
+          <li>(بتسمعي الكلام)</li>
+          <li>(صريحه)</li>
+        </ul>
+      </section>
+
+      <!-- قسم مؤقت 2 -->
+      <section class="card reveal">
+        <h2 class="gold">من القلب</h2>
+        <p>(نهايه الكلام لو بعدتي عني هنفخك انتي حره بقا)</p>
+      </section>
+
+      <footer class="foot reveal">
+        <div class="script big">Renda</div>
+        <p>من أخوكي اللي بيحبك ♡</p>
+      </footer>
+    </div>
+
+    <!-- زر الأغنية بعد الدخول للموقع -->
+    <button id="musicBtn" type="button" aria-label="تشغيل أو إيقاف الأغنية">
+      <span class="ico">♪</span>
+    </button>
+  </main>
+
+  <script>
+/* ============ Renda — main.js ============ */
+(function () {
+  'use strict';
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const body = document.body;
+  const intro = document.getElementById('intro');
+  const site = document.getElementById('site');
+  const song = document.getElementById('song');
+  const musicBtn = document.getElementById('musicBtn');
+  const skipBtn = document.getElementById('skipBtn');
+  const introText = document.getElementById('introText');
+
+  /* ---------- Rose petals (shared engine) ---------- */
+  function petalSystem(canvas, count) {
+    const ctx = canvas.getContext('2d');
+    let W, H, dpr, petals = [], raf, running = true;
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = canvas.clientWidth; H = canvas.clientHeight;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    function make(initial) {
+      const s = 6 + Math.random() * 16;
+      return {
+        x: Math.random() * W, y: initial ? Math.random() * H : -30,
+        s, vy: 0.4 + s / 14 + Math.random() * 0.6,
+        vx: (Math.random() - 0.5) * 0.5, rot: Math.random() * 6.28,
+        vr: (Math.random() - 0.5) * 0.04, sw: Math.random() * 6.28,
+        swS: 0.01 + Math.random() * 0.02,
+        c: ['#b3122f', '#8f0f27', '#d01a3c', '#6e0b1e'][(Math.random() * 4) | 0],
+        a: 0.55 + Math.random() * 0.4
+      };
+    }
+    function draw(p) {
+      ctx.save();
+      ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+      ctx.globalAlpha = p.a; ctx.fillStyle = p.c;
+      ctx.beginPath();
+      ctx.moveTo(0, -p.s);
+      ctx.bezierCurveTo(p.s, -p.s * 0.6, p.s * 0.9, p.s * 0.7, 0, p.s);
+      ctx.bezierCurveTo(-p.s * 0.9, p.s * 0.7, -p.s, -p.s * 0.6, 0, -p.s);
+      ctx.fill();
+      ctx.restore();
+    }
+    function tick() {
+      if (!running) return;
+      ctx.clearRect(0, 0, W, H);
+      for (let i = 0; i < petals.length; i++) {
+        const p = petals[i];
+        p.sw += p.swS; p.x += p.vx + Math.sin(p.sw) * 0.6; p.y += p.vy; p.rot += p.vr;
+        if (p.y > H + 30) petals[i] = make(false);
+        draw(p);
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    petals = Array.from({ length: count }, () => make(true));
+    tick();
+    return {
+      stop() { running = false; cancelAnimationFrame(raf); ctx.clearRect(0, 0, W, H); },
+      start() { if (!running) { running = true; tick(); } }
+    };
+  }
+
+  const isMobile = window.innerWidth < 700;
+  const introPetals = reduce ? null : petalSystem(document.getElementById('introPetals'), isMobile ? 18 : 34);
+  let mainPetals = null;
+
+  /* ---------- Music ---------- */
+  const bgMusic = document.getElementById('bgMusic');
+  const introMusicBtn = document.getElementById('introMusicBtn');
+  let musicStarted = false;
+
+  function setMusicButtons(playing) {
+    [musicBtn, introMusicBtn].forEach(btn => {
+      if (!btn) return;
+      btn.classList.toggle('playing', playing);
+      btn.classList.toggle('muted', !playing);
+      if (btn === introMusicBtn) {
+        const label = btn.querySelector('span:last-child');
+        if (label) label.textContent = playing ? 'الأغنية تعمل' : 'تشغيل الأغنية';
+      }
+    });
+  }
+
+  async function playMusic() {
+    if (!bgMusic) return false;
+    bgMusic.volume = 0.85;
+    try {
+      await bgMusic.play();
+      musicStarted = true;
+      setMusicButtons(true);
+      return true;
+    } catch (_) {
+      setMusicButtons(false);
+      return false;
+    }
+  }
+
+  function toggleMusic() {
+    if (!bgMusic) return;
+    if (bgMusic.paused) playMusic();
+    else {
+      bgMusic.pause();
+      setMusicButtons(false);
+    }
+  }
+
+  if (musicBtn) musicBtn.addEventListener('click', toggleMusic);
+  if (introMusicBtn) introMusicBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    toggleMusic();
+  });
+
+  // نحاول التشغيل مباشرة، ولو المتصفح منع الـautoplay يبدأ عند أول تفاعل.
+  window.addEventListener('load', playMusic, { once: true });
+  ['pointerdown', 'touchstart', 'keydown'].forEach(evt => {
+    document.addEventListener(evt, () => { if (!musicStarted) playMusic(); }, { passive: true });
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  function setupReveal() {
+    const els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+    const io = new IntersectionObserver((en) => {
+      en.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(e => io.observe(e));
+  }
+
+  /* ---------- Enter the site ---------- */
+  let entered = false;
+  function enterSite() {
+    if (entered) return; entered = true;
+    try { sessionStorage.setItem('rendaIntroSeen', '1'); } catch (e) {}
+    intro.classList.add('done');
+    body.classList.remove('is-intro');
+    site.setAttribute('aria-hidden', 'false');
+    window.scrollTo(0, 0);
+    mainPetals = reduce ? null : petalSystem(document.getElementById('petals'), isMobile ? 16 : 30);
+    setupReveal();
+    playMusic();                       // استمرار/بدء الأغنية بعد فتح الموقع
+    setTimeout(() => { if (introPetals) introPetals.stop(); }, 1600);
+  }
+
+  skipBtn.addEventListener('click', enterSite);
+
+  /* ---------- Run intro (once per visit) ---------- */
+  let seen = false;
+  try { seen = sessionStorage.getItem('rendaIntroSeen') === '1'; } catch (e) {}
+
+  if (seen || reduce) {
+    // بدون دخلة: ندخل علطول (الأغنية ممكن تتمنع من المتصفح لحد أول لمسة)
+    intro.style.display = 'none';
+    entered = false; enterSite();
+  } else {
+    // الأميرة "بتمشي" = تقريب سينمائي ناحية الباب، وبعدها الباب يشع نور ونفتح الموقع
+    requestAnimationFrame(() => intro.classList.add('walk'));
+    setTimeout(() => introText.classList.add('show'), 2200);
+    setTimeout(() => introText.classList.remove('show'), 6200);
+    setTimeout(enterSite, 7600);
+  }
+})();
+
+
+// Background music: try autoplay, then start on the first user interaction
+(() => {
+  const music = document.getElementById('bgMusic');
+  if (!music) return;
+  music.volume = 0.85;
+
+  const startMusic = async () => {
+    try {
+      await music.play();
+      cleanup();
+    } catch (_) {
+      // Browser autoplay policy may require a user gesture.
+    }
+  };
+
+  const cleanup = () => {
+    ['click', 'touchstart', 'pointerdown', 'keydown'].forEach(evt =>
+      document.removeEventListener(evt, startMusic)
+    );
+  };
+
+  window.addEventListener('load', startMusic, { once: true });
+  ['click', 'touchstart', 'pointerdown', 'keydown'].forEach(evt =>
+    document.addEventListener(evt, startMusic, { passive: true })
+  );
+})();
+
+  </script>
+
+  <!-- Background music -->
+  <audio id="bgMusic" preload="auto" loop playsinline>
+    <source src="assets/music.m4a" type="audio/mp4">
+  </audio>
+
+</body>
+</html>
