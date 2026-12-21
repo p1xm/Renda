@@ -36,6 +36,21 @@
     #intro{position:fixed;inset:0;z-index:50;background:#000;overflow:hidden;transition:opacity 1.4s ease,visibility 1.4s}#intro.done{opacity:0;visibility:hidden;pointer-events:none}.intro-stage{position:absolute;inset:0;overflow:hidden}#introImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 55%;transform-origin:67% 50%;transform:scale(1);will-change:transform,filter}.intro-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.65) 100%)}.door-glow{position:absolute;left:67%;top:50%;width:10vmax;height:10vmax;transform:translate(-50%,-50%) scale(.2);opacity:0;pointer-events:none;background:radial-gradient(circle,#fff6d8 0%,#ffd983 35%,rgba(255,190,90,.35) 60%,transparent 72%);mix-blend-mode:screen}#introPetals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.intro-text{position:absolute;left:0;right:0;bottom:12%;text-align:center;pointer-events:none;opacity:0;transform:translateY(14px);transition:opacity 1.6s ease,transform 1.6s ease}.intro-text .script{font-size:clamp(54px,14vw,110px);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,0,0,.8))}.intro-text.show{opacity:1;transform:none;pointer-events:auto}.intro-music-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;padding:9px 20px;border-radius:30px;background:rgba(20,7,11,.72);color:var(--gold-2);border:1px solid rgba(212,175,55,.8);font:inherit;font-size:16px;cursor:pointer;backdrop-filter:blur(7px);box-shadow:0 5px 22px rgba(0,0,0,.45),0 0 15px rgba(212,175,55,.2);pointer-events:auto}.intro-music-btn:hover{background:rgba(122,18,48,.85)}.intro-music-btn .ico{font-size:21px;line-height:1}#skipBtn{position:absolute;top:max(16px,env(safe-area-inset-top));left:16px;z-index:5;background:rgba(20,7,11,.55);color:var(--gold-2);border:1px solid rgba(212,175,55,.6);padding:8px 18px;border-radius:30px;font:inherit;font-size:16px;cursor:pointer;backdrop-filter:blur(6px)}#skipBtn:hover{background:rgba(212,175,55,.2)}
     #intro.walk #introImg{animation:dolly 7.5s cubic-bezier(.45,.05,.35,1) forwards}@keyframes dolly{0%{transform:scale(1) translate3d(0,0,0)}70%{transform:scale(1.9) translate3d(-1.5%,0,0)}100%{transform:scale(3.4) translate3d(-2%,0,0);filter:brightness(1.35)}}#intro.walk .door-glow{animation:glow 7.5s ease-in forwards}@keyframes glow{0%,55%{opacity:0;transform:translate(-50%,-50%) scale(.2)}80%{opacity:.85;transform:translate(-50%,-50%) scale(2)}100%{opacity:1;transform:translate(-50%,-50%) scale(14)}}
     #site{position:relative;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(122,18,48,.55),transparent 60%),linear-gradient(180deg,#14070b,#2a0712 40%,#14070b);opacity:0;transition:opacity 1.6s ease}body:not(.is-intro) #site{opacity:1}#site::before{content:"";position:fixed;inset:0;z-index:0;background:url('assets/background.jpg') center top/cover no-repeat;opacity:.9}@media (min-width:900px){#site::before{background:url('assets/background.jpg') center top/auto 100% no-repeat,radial-gradient(ellipse at center,#3a0a1b,#14070b 75%)}}#site::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(20,7,11,.25),rgba(20,7,11,.55))}#petals{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}.stage{position:relative;z-index:2;width:min(640px,calc(100% - 40px));margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 0 120px}@media (min-width:900px){.stage{width:min(470px,calc(100% - 40px))}}.hero{margin:6px 0 26px}.banner{width:100%;border-radius:14px;border:1px solid rgba(212,175,55,.55);box-shadow:0 10px 40px rgba(0,0,0,.6),0 0 30px rgba(212,175,55,.15)}.card{position:relative;margin:26px 0;padding:28px 24px;background:linear-gradient(160deg,rgba(74,10,26,.78),rgba(20,7,11,.82));border:1px solid rgba(212,175,55,.5);border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.5),inset 0 0 40px rgba(122,18,48,.25);backdrop-filter:blur(3px)}.card::before,.card::after{content:"❖";position:absolute;color:var(--gold);font-size:14px;opacity:.8;top:8px}.card::before{right:12px}.card::after{left:12px}.card h2,#gallery h2{font-size:30px;margin-bottom:10px;line-height:1.5}.card p{color:var(--ivory);text-align:justify;text-justify:inter-word}.hearts{list-style:none}.hearts li{padding:6px 0 6px 0;padding-right:30px;position:relative}.hearts li::before{content:"♥";position:absolute;right:0;color:var(--rose);text-shadow:0 0 8px rgba(179,18,47,.7)}#gallery{margin:40px 0}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.gallery figure{border:1px solid rgba(212,175,55,.6);border-radius:14px;overflow:hidden;background:#1b0a10;box-shadow:0 8px 24px rgba(0,0,0,.55)}.gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%}.gallery figcaption{padding:8px 10px;font-size:15px;color:var(--gold-2);text-align:center}.foot{text-align:center;margin-top:50px}.foot .big{font-size:clamp(60px,16vw,96px);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}.foot p{color:var(--gold-2)}.reveal{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}.reveal.in{opacity:1;transform:none}#musicBtn{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:18px;z-index:20;width:52px;height:52px;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 30% 30%,#7a1230,#3a0714);border:1.5px solid var(--gold);color:var(--gold-2);font-size:24px;box-shadow:0 6px 20px rgba(0,0,0,.6),0 0 18px rgba(212,175,55,.3)}#musicBtn.playing .ico{animation:spin 4s linear infinite}#musicBtn.muted{opacity:.7}#musicBtn.muted::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;background:var(--gold-2);transform:rotate(-40deg)}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){#intro.walk #introImg,#intro.walk .door-glow{animation:none}.reveal{transition:none;opacity:1;transform:none}}
+  
+    /* ===== سامحيني؟ ===== */
+    .forgive{text-align:center;overflow:hidden}
+    .forgive h2{margin-bottom:6px}
+    .forgive .q{color:var(--gold-2);font-size:1.05em;margin-bottom:10px}
+    .fg-arena{position:relative;height:190px;margin-top:8px;touch-action:none;-webkit-user-select:none;user-select:none}
+    .fg-btn{position:absolute;font-family:inherit;font-size:1em;font-weight:700;border-radius:999px;padding:12px 26px;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap;transition:left .28s cubic-bezier(.3,1.5,.5,1),top .28s cubic-bezier(.3,1.5,.5,1),transform .2s}
+    .fg-yes{left:50%;top:18px;transform:translateX(-50%);background:var(--gold-grad);color:#3a0714;border:1.5px solid #fff3c4;box-shadow:0 6px 22px rgba(212,175,55,.35);animation:fgpulse 1.8s ease-in-out infinite}
+    .fg-no{left:20%;top:112px;background:transparent;color:var(--ivory);border:1.5px solid rgba(240,210,138,.7);touch-action:none}
+    @keyframes fgpulse{0%,100%{box-shadow:0 6px 22px rgba(212,175,55,.35)}50%{box-shadow:0 6px 34px rgba(212,175,55,.75)}}
+    .fg-hint{min-height:1.9em;color:var(--gold-2);font-size:.9em;margin-top:6px}
+    .fg-done{display:none}
+    .forgive.won .fg-arena,.forgive.won .q,.forgive.won .fg-hint{display:none}
+    .forgive.won .fg-done{display:block}
+    .fg-done .big{font-size:2.2em;margin-bottom:6px}
   </style>
 </head>
 <body class="is-intro">
@@ -118,6 +133,23 @@
       <section class="card reveal">
         <h2 class="gold">من القلب</h2>
         <p>(نهايه الكلام لو بعدتي عني هنفخك انتي حره بقا)</p>
+      </section>
+
+      <!-- ===== سامحيني؟ ===== -->
+      <section class="card reveal forgive" id="forgive">
+        <h2 class="gold">سامحيني؟</h2>
+        <div style="font-size:30px;line-height:1">🥺</div>
+        <p class="q">بعد كل الكلام ده... ينفع نصفّي؟</p>
+        <div class="fg-arena" id="fgArena">
+          <button type="button" class="fg-btn fg-yes" id="fgYes">أيوه 🤍</button>
+          <button type="button" class="fg-btn fg-no" id="fgNo">لسه شوية</button>
+        </div>
+        <p class="fg-hint" id="fgHint"></p>
+        <div class="fg-done">
+          <div class="big">🌹</div>
+          <h2 class="gold">شكراً يا قمري</h2>
+          <p>(اكتب هنا كلمة بعد ما تسامحه، مثلاً: كنت متأكد إنك أكبر من الزعل 🤍)</p>
+        </div>
       </section>
 
       <footer class="foot reveal">
@@ -264,6 +296,67 @@
   ['pointerdown', 'touchstart', 'keydown'].forEach(evt => {
     document.addEventListener(evt, () => { if (!musicStarted) playMusic(); }, { passive: true });
   });
+
+
+  /* ---------- سامحيني؟ (الزرار الهارب - مناسب للموبايل) ---------- */
+  (function () {
+    const arena = document.getElementById('fgArena');
+    const yes = document.getElementById('fgYes');
+    const no = document.getElementById('fgNo');
+    const hint = document.getElementById('fgHint');
+    const card = document.getElementById('forgive');
+    if (!arena || !yes || !no) return;
+    const msgs = ['😄 مش هتمسكيني', 'قربتي... بس لأ', 'حاولي تاني', 'الزرار ده بيخاف منك', 'ما تدوسي أيوه بقا 🥹', 'أنا هنا يا ريندا 👀'];
+    const labels = ['لسه شوية', 'لسه شوية؟', 'متأكدة؟', 'فكري تاني', 'طيب خلاص؟', 'ارحميني 🥺'];
+    let n = 0, last = 0;
+
+    function rect(el) { return el.getBoundingClientRect(); }
+    function dodge() {
+      const now = Date.now();
+      if (now - last < 120) return; last = now;
+      n++;
+      no.textContent = labels[Math.min(n, labels.length - 1)];
+      hint.textContent = msgs[(n - 1) % msgs.length];
+      const a = rect(arena), b = rect(no), y = rect(yes);
+      const maxX = Math.max(0, a.width - b.width - 8), maxY = Math.max(0, a.height - b.height - 8);
+      let x, t, tries = 0;
+      do {
+        x = 4 + Math.random() * maxX; t = 4 + Math.random() * maxY; tries++;
+        // ما يقعدش فوق زرار "أيوه" ولا في نفس المكان تاني
+        var overlap = !(x + b.width < y.left - a.left - 8 || x > y.right - a.left + 8 || t + b.height < y.top - a.top - 8 || t > y.bottom - a.top + 8);
+        var same = Math.hypot(x - (b.left - a.left), t - (b.top - a.top)) < 90;
+      } while ((overlap || same) && tries < 25);
+      no.style.left = x + 'px'; no.style.top = t + 'px';
+      if (navigator.vibrate) { try { navigator.vibrate(15); } catch (e) {} }
+    }
+    // اللمس أو الماوس أو الضغطة: يهرب قبل ما الإصبع يوصل
+    ['pointerdown', 'touchstart', 'mouseenter', 'focus'].forEach(ev =>
+      no.addEventListener(ev, e => { if (e.cancelable) e.preventDefault(); dodge(); }, { passive: false }));
+    no.addEventListener('click', e => { e.preventDefault(); dodge(); });
+    // لو الإصبع قرّب منه وهو بيتحرك على الشاشة
+    arena.addEventListener('pointermove', e => {
+      const b = rect(no);
+      const cx = b.left + b.width / 2, cy = b.top + b.height / 2;
+      if (Math.hypot(e.clientX - cx, e.clientY - cy) < Math.max(b.width, 70) * 0.85) dodge();
+    });
+    arena.addEventListener('touchmove', e => {
+      const t0 = e.touches[0]; if (!t0) return;
+      const b = rect(no);
+      const cx = b.left + b.width / 2, cy = b.top + b.height / 2;
+      if (Math.hypot(t0.clientX - cx, t0.clientY - cy) < Math.max(b.width, 70) * 0.85) dodge();
+    }, { passive: true });
+
+    yes.addEventListener('click', () => {
+      card.classList.add('won');
+      if (navigator.vibrate) { try { navigator.vibrate([40, 60, 40]); } catch (e) {} }
+      // مطر ورد كثيف لثواني
+      const c = document.createElement('canvas');
+      c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40';
+      document.body.appendChild(c);
+      const sys = petalSystem(c, isMobile ? 70 : 120);
+      setTimeout(() => { sys.stop(); c.remove(); }, 6500);
+    });
+  })();
 
   /* ---------- Reveal on scroll ---------- */
   function setupReveal() {
